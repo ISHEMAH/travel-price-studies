@@ -1,0 +1,299 @@
+{
+ "scrapedAt": "2026-12-18T21:50:01.451Z",
+ "searchQuery": null,
+ "dateFrom": "2026-11-08",
+ "dateTo": null,
+ "onlyNewMessages": false,
+ "totalMessages": 2586,
+ "requests": 149,
+ "channels": [
+  {
+   "channel": "durov",
+   "messagesSaved": 30,
+   "info": {
+    "title": "Pavel Durov",
+    "username": "durov",
+    "description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
+    "photoUrl": "https://cdn4.telesco.pe/file/iyiXc_4mSAN3kgwRUbQTkTWlTvt7kD9fIG1VdYC2LYvq2CXSc-xLa06Mq7nDTpF974KPaIBx2cLUS353mNKrXc7EDnYxzfCZEgdT_5aDj9ZRCwGSUn02B2X4t21GY2oWLs1Zv6yZ7utMh-zrCKdja4XpkbjtMqkrLXo0akjvz224Xqg68qQ-hRm2nwfPv1jJ5uRkgNwyvxmVncyPg4Nf6f5ZoGoxVsALtXlJiU-5W2NLs1GDhy4rD1bRd4bNRWfcd0OLyG5iwybcK51q3hgXW6KCKM5xl9RwynaiFFTVQKNNlNiLzYI0NDR8usGBY6JS1HD4wRKpg1d2z_CR1fa3Eg.jpg",
+    "verified": true,
+    "subscribers": 9680000,
+    "photos": 108,
+    "videos": 47,
+    "files": null,
+    "links": 210
+   },
+   "oldestDate": "2026-11-09T13:00:39+00:00",
+   "newestDate": "2026-12-09T19:30:05+00:00",
+   "mostViewed": {
+    "views": 3230000,
+    "url": "https://t.me/durov/564",
+    "text": "\u2b50\ufe0f Telegram bots and mini apps can accept only Stars (*Grams"
+   }
+  },
+  {
+   "channel": "telegram",
+   "messagesSaved": 0,
+   "info": {
+    "title": "Telegram News",
+    "username": "telegram",
+    "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
+    "photoUrl": "https://cdn1.telesco.pe/file/BjaHPNOu0NJjwU1KE5DAhTS6H_R5LDceDqnixsQk2Vo7pyTyUAYHp857hmb81PDHibBp0HNCouOXZu0uDXPntYUkZiY7rN7hsopwSFFAmMf69QjjNBAXb3hyPLlO4nlYBQ5Y2khVpyjodyeP5dHAUY88HWMI-qf2wUSk5iRWkPZP3pzHR5LJlDBp6ieRBD9KkUtkR9YHctOMpErIZk3Ih4cJxszTEqXPJzi93DN--p0uTDasVBYu0bDwSIHfETGlPQNeddyJYUsfYWowfJERWuCPN04zzzAVQ_PD6PI00R-Lav_x_e-xofr9C3OSenjhxftxuuSrLnk7PATwsvr6JQ.jpg",
+    "verified": true,
+    "subscribers": 8930000,
+    "photos": 16,
+    "videos": 228,
+    "files": null,
+    "links": 378
+   },
+   "oldestDate": null,
+   "newestDate": null,
+   "mostViewed": null
+  },
+  {
+   "channel": "tginfo",
+   "messagesSaved": 18,
+   "info": {
+    "title": "Telegram Info",
+    "username": "tginfo",
+    "description": "\u041d\u043e\u0432\u043e\u0441\u0442\u0438 \u043e Telegram\n\n\u0427\u0430\u0442 \u0438 \u043e\u0442\u0432\u0435\u0442\u044b \u043d\u0430 \u0432\u043e\u043f\u0440\u043e\u0441\u044b: @tginfochat\nBeta Info: @betainfo\nEnglish mirror: @tginfoen\nTON: @infoton\n\u0420\u0435\u0434\u0430\u043a\u0446\u0438\u044f \u0432\u0435\u0449\u0430\u0435\u0442: @tginfolive\n\n\u041f\u0440\u0430\u0432\u0438\u043b\u0430: t.me/tginfo/42\n\u041f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044c: donate.tginfo.me\n\n\u041f\u0430\u0440\u0442\u043d\u0451\u0440\u0441\u0442\u0432\u043e \u0438 \u043f\u0440\u0435\u0434\u043b\u043e\u0436\u043a\u0430: @infowritebot\n\nCC-BY 4.0",
+    "photoUrl": "https://cdn4.telesco.pe/file/RA7pZ-8VEXZ7gJvSWeG9Q6mB_0OfidhZB2kg1z2CINeGcwhd5TIM1GI7yUAEq6t8U4lHPj7P7oZg_dmA4SKZsPZ_ZAI4Jx4hRRsri6Gm10b44wjWbDpySAuBMO3tbjip5RiGp7eeUwDNIe7FfZbuofdA0HVxHd_qktd4NLKBXv-syk4e_BouRtGTaZ8iDPd5ZF0QdvRtUq9-pLBHODWJZ8WHWYGwgBUWPnvEnYOnX7auFbO-dR_FW_SmWPRZbXAw0-NItgx0jseE4PciVTiIxdZHZ1UudgdzMNP22zkfoL_UpIZndsXkKR6RMceWWVSIvBjLWAjm0pxNmoRynYI66g.jpg",
+    "verified": false,
+    "subscribers": 86500,
+    "photos": 1400,
+    "videos": 92,
+    "files": 134,
+    "links": 2980
+   },
+   "oldestDate": "2026-11-09T11:06:56+00:00",
+   "newestDate": "2026-12-15T07:01:50+00:00",
+   "mostViewed": {
+    "views": 39600,
+    "url": "https://t.me/tginfo/4455",
+    "text": "\u041d\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043d\u043e, \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0438\u0440\u0443\u044e\u0442\u0441\u044f \u043b\u0438 0-day \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438 \u0432 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0445 "
+   }
+  },
+  {
+   "channel": "cointelegraph",
+   "messagesSaved": 400,
+   "info": {
+    "title": "Cointelegraph",
+    "username": "cointelegraph",
+    "description": "The Future of Money\n\nUnbiased crypto, markets & Web3 news in real-time. Trusted since 2013.\n\n\ud83d\udd14 Turn on notifications to catch the calls that move markets.\n\nExplore: linktr.ee/cointelegraph_mobile\n\nFor ads: advertise@cointelegraph.com",
+    "photoUrl": "https://cdn4.telesco.pe/file/CkHc5fEYNRa-0IltahaXOSAFCtcdgRIPUUqdPjtoHl-fp6aa-krZhSldBlrYzVMnTWIRsPZSil353uwaJaLl7xvrKqeKJD0dB-tdeBr0zdlI-04oz5oDmTKJLeoyHFJDTVuZiFsmGdKW41l0H4-eflVuwU-35GMh4bLcqAzFWwRaXPC0oexOKicayaK6jqQM388IQ2P3hgGZqgPly3Kzfg5W39LmLYODOn_VhguVSBrLlwBeHkqnEb7vAZSAbcabtxzB48TVjRpsD9JKawqnzf3KBuJVB0gW8NF7kGWraj7H5iZpnlPFNMT-mTM6HoYtjnv6A63qkzbEZPHELJpJ_A.jpg",
+    "verified": false,
+    "subscribers": 326000,
+    "photos": 22000,
+    "videos": 1320,
+    "files": 4,
+    "links": 59200
+   },
+   "oldestDate": "2026-11-19T18:10:39+00:00",
+   "newestDate": "2026-12-18T19:46:00+00:00",
+   "mostViewed": {
+    "views": 210000,
+    "url": "https://t.me/cointelegraph/73530",
+    "text": "\ud83d\udea8 ALERT: 1Password confirms a breach through an employee\u2019s "
+   }
+  },
+  {
+   "channel": "whale_alert_io",
+   "messagesSaved": 400,
+   "info": {
+    "title": "Whale Alert",
+    "username": "whale_alert_io",
+    "description": "The most advanced #blockchain tracker and analytics system reporting large and interesting transactions as they happen. All data available through our API.",
+    "photoUrl": "https://cdn4.telesco.pe/file/ULE0kSnGgL5EEIhewQXHWbnRQ4N0Z3njdKht2_S7GcO2JXxj6FRKhe04A4KHAj17duFRpoHJPaeGJdyZ9breM0S_ldZ4HV6Y4KS-g4wse4N1Y1DR_zf2S2plEp-q388Hb5wcpKQY5BlVh05i6efkeWeR4SA-Se8b3_UtPr7mDMBudnsUZ-pqssatfa0WcSgbq75ZQbDrMCF6KDXkW22f2QMrTjcxaFvi1SMeHPA2AqkpIqCtVWDg8quM5uoQEI_DyTnL1p8jvC4YiVFfBd0_thSIqS7qa0wPo8WzzddHHIXb7IwBy76-A5feUUPPdIFLHuAS0sDbLnbEWtjqLj04gg.jpg",
+    "verified": false,
+    "subscribers": 295000,
+    "photos": 6,
+    "videos": null,
+    "files": null,
+    "links": 106000
+   },
+   "oldestDate": "2026-12-09T00:18:50+00:00",
+   "newestDate": "2026-12-18T21:37:27+00:00",
+   "mostViewed": {
+    "views": 40700,
+    "url": "https://t.me/whale_alert_io/106192",
+    "text": "\ud83d\udca4 A dormant address containing 50 $BTC (2,371,712 USD) has "
+   }
+  },
+  {
+   "channel": "binance_announcements",
+   "messagesSaved": 137,
+   "info": {
+    "title": "Binance Announcements",
+    "username": "binance_announcements",
+    "description": "Binance Official English Group\n@binanceexchange\nBinance Official Chinese Group\n@BinanceChinese\n\nBinance English Announcements\n@binance_announcements\nBinance Chinese Announcements\n@binance_cn",
+    "photoUrl": "https://cdn5.telesco.pe/file/pgJfbXg4UUehxeEZ0OnuaLFv3Jjldb3I9r0Xaw1k7kzz3AFqXYE8Pc0dCnzB0Ru63atpCGvBlhn1pYkCwGI4FOSzZjugkaQs2h_s7lytzy9yKRG77Y9oIqF1U707bTVR372LdFnc9XmG7p3u8R1BtMJQlxMq8kv6RuY5Gzcy1K305_25anwPCo3lMkJBByqYwk4lPq3nvxn_Vga8eWjOR-8tc3iqTk2l7RL3P9a4-mypdqFARrBnGXLH7mfelbQTgtaLcp-xyFcOibDqcrhXVhgae4ryY3fIKpJenyLxDuCmqoPJktu-OL-TsqpkfCOolS-FmDyu46Jc35j8aeDW8g.jpg",
+    "verified": true,
+    "subscribers": 3040000,
+    "photos": 5730,
+    "videos": 2270,
+    "files": null,
+    "links": 9020
+   },
+   "oldestDate": "2026-11-10T01:02:54+00:00",
+   "newestDate": "2026-12-18T16:03:02+00:00",
+   "mostViewed": {
+    "views": 131000,
+    "url": "https://t.me/binance_announcements/9131",
+    "text": "Binance Alpha Trading Competition: Trade LAB (LAB) and Share"
+   }
+  },
+  {
+   "channel": "AJENews_Official",
+   "messagesSaved": 400,
+   "info": {
+    "title": "Al Jazeera English",
+    "username": "AJENews_Official",
+    "description": "Your Voice. Your Story. Your Platform.",
+    "photoUrl": "https://cdn4.telesco.pe/file/k10uydRi6mJQKvQ6lTFarYOk-5SZmg6GoJus4JZhXhYFl0B5Zm37C_0CMcFgg7aXlEcgkq9uObCorU8qLdyMHr_L6RcRGiP9yGDJ4Jmb2_QfkMhcKdPyPHd_zEfUtbwnByr-hi9KLh-J-9c4OVfea8oWjscuH2hPWmuXybO5RFm_b63Y3wX_wM2DirgknVfwf6PJ78uf5Xra4ZW78En2zSWbJTTV9r-vJ75ubBb9fD-bdHSrXKB1eTjegDyxI47rVjvxTcSE29cOHkkYp-K_P_uW1jJOPlt2GdZQcvmTCo1jMybUpWtxLfyT9ON3lGPFgJBKciDm4aYhdibdoVvaqA.jpg",
+    "verified": true,
+    "subscribers": 34300,
+    "photos": 7320,
+    "videos": 186,
+    "files": null,
+    "links": 13100
+   },
+   "oldestDate": "2026-12-10T04:16:01+00:00",
+   "newestDate": "2026-12-18T21:46:01+00:00",
+   "mostViewed": {
+    "views": 1460,
+    "url": "https://t.me/AJENews_Official/13376",
+    "text": "Somalia relaunches national airline after 35-year absence fr"
+   }
+  },
+  {
+   "channel": "bbcrussian",
+   "messagesSaved": 400,
+   "info": {
+    "title": "BBC News | \u0420\u0443\u0441\u0441\u043a\u0430\u044f \u0441\u043b\u0443\u0436\u0431\u0430",
+    "username": "bbcrussian",
+    "description": "\u041e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u043a\u0430\u043d\u0430\u043b\n\u0420\u0443\u0441\u0441\u043a\u043e\u0439 \u0441\u043b\u0443\u0436\u0431\u044b \u0411\u0438-\u0431\u0438-\u0441\u0438 \u041d\u044c\u044e\u0437\n\nhttps://www.bbc.com/russian",
+    "photoUrl": "https://cdn4.telesco.pe/file/k560x_FtV1ZkpDbegiWJ6JtCYbmOuTUB_OZx_u4tAIGK7Zhw4etD0PndsWS0RMs56sdmJJ9H80EFbcAqBSNQC_4tlFerlU5H6NNwgtChPQ87snMstWEG14X4oNTWBn_j5_ZSspJFaHXSyo0cHX7ygZB71WqGMVorXgtP9jsbhn47tZAQ-PI_81oxDSpEEQntZYgUCR247hrEYK0_lWg8VzgjbWEtMStsQ0WS2HBQ55w-BPPWWfIxcoCn1pfxoZGzsjLo7ZF9b08IRJXKwYZjKku2PIMQiTm3mH488S40Ywtp2UdFSByYIj8QtxaX69r9I1d-ZrJ3HgsrUcSUPal-EQ.jpg",
+    "verified": true,
+    "subscribers": 388000,
+    "photos": 22000,
+    "videos": 4500,
+    "files": 20,
+    "links": 64200
+   },
+   "oldestDate": "2026-12-07T17:32:35+00:00",
+   "newestDate": "2026-12-18T21:39:42+00:00",
+   "mostViewed": {
+    "views": 99600,
+    "url": "https://t.me/bbcrussian/102431",
+    "text": "\u041c\u043e\u0449\u043d\u044b\u0439 \u0432\u0437\u0440\u044b\u0432 \u043d\u0430 \u0437\u0430\u0432\u043e\u0434\u0435 \u043f\u043e \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0441\u0442\u0432\u0443 \u0432\u0437\u0440\u044b\u0432\u0447\u0430\u0442\u044b\u0445 \u0432\u0435\u0449\u0435\u0441\u0442\u0432 \u0432 "
+   }
+  },
+  {
+   "channel": "meduzalive",
+   "messagesSaved": 400,
+   "info": {
+    "title": "\u041c\u0435\u0434\u0443\u0437\u0430 \u2014 LIVE",
+    "username": "meduzalive",
+    "description": "\u0413\u043b\u0430\u0432\u043d\u044b\u0439 \u0442\u0435\u043b\u0435\u0433\u0440\u0430\u043c-\u043a\u0430\u043d\u0430\u043b \u00ab\u041c\u0435\u0434\u0443\u0437\u044b\u00bb. \u0414\u043b\u044f \u0441\u0432\u044f\u0437\u0438: @m_needs_you\n\n\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0434\u043b\u044f iOS https://mdza.io/JtSJ9t50Ww4\n\u0418 \u0434\u043b\u044f Android https://mdza.io/IQkzDh0RHw4",
+    "photoUrl": "https://cdn4.telesco.pe/file/eWWtUWxbbf0ay2TYqwNQz0GCBTOv2SRnUd2J96ymMvO10QpastjF81n9gX76-qWoZG9NRQcRoGxe3EVSXhhomjebbzjVgdMKW5SapBQnq_cmy141c8LRcoEDEeu9nLQ3v0Sh1svhO_v0vn-00uHUa_ZbVVgGVnYkPRzLAdAqKku-itC--Ff0D6wG_c95uVkcQAJXZLS2oOVaLIJfVsZFj3TyfnXgDfLnXGfXlCOWjOQ06KzWYBfs6AHq-B6UNKQ0GPxCcTrQ1wLW-s1vwneqmgF4HfHZQJOhQOdlalacLC_igymHxNOF0xUzq4e07u8q7S_L6fUAG4HaiShjU0Mc-A.jpg",
+    "verified": true,
+    "subscribers": 1110000,
+    "photos": 26600,
+    "videos": 5550,
+    "files": 39,
+    "links": 117000
+   },
+   "oldestDate": "2026-12-10T09:20:25+00:00",
+   "newestDate": "2026-12-18T21:11:02+00:00",
+   "mostViewed": {
+    "views": 211000,
+    "url": "https://t.me/meduzalive/151882",
+    "text": "\u0412 \u043f\u0440\u0438\u0433\u043e\u0440\u043e\u0434\u0435 \u0411\u0435\u043b\u0433\u0440\u0430\u0434\u0430 \u2014 \u0432\u0437\u0440\u044b\u0432\u044b \u043d\u0430 \u043e\u0431\u043e\u0440\u043e\u043d\u043d\u043e\u043c \u0437\u0430\u0432\u043e\u0434\u0435. \u0412\u043b\u0430\u0441\u0442\u0438 \u044d\u0432"
+   }
+  },
+  {
+   "channel": "rian_ru",
+   "messagesSaved": 400,
+   "info": {
+    "title": "\u0420\u0418\u0410 \u041d\u043e\u0432\u043e\u0441\u0442\u0438",
+    "username": "rian_ru",
+    "description": "\u0413\u043b\u0430\u0432\u043d\u044b\u0435 \u041d\u043e\u0432\u043e\u0441\u0442\u0438 \u0420\u0418\u0410\n\n\u0410\u0432\u0442\u043e\u0440\u044b \u043a\u0430\u043d\u0430\u043b\u0430 - \u043d\u0430\u0448\u0438 \u043a\u043e\u0440\u0440\u0435\u0441\u043f\u043e\u043d\u0434\u0435\u043d\u0442\u044b \u0432 \u0420\u043e\u0441\u0441\u0438\u0438 \u0438 \u0437\u0430 \u0440\u0443\u0431\u0435\u0436\u043e\u043c. \u041c\u044b \u0440\u0430\u0441\u0441\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u043c \u043e \u0442\u043e\u043c, \u0447\u0442\u043e \u0432\u0438\u0434\u0438\u043c \u0441\u0430\u043c\u0438.\n\n\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u0432 \u043f\u0435\u0440\u0435\u0447\u043d\u0435 \u0420\u041a\u041d www.gosuslugi.ru/snet/678637f9506f967728faabaa",
+    "photoUrl": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGRlZnM%2BPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCUiIHgyPSIwJSIgeTE9IjAlIiB5Mj0iMTAwJSI%2BPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmY2Q2YSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZmYTg1YyIvPjwvbGluZWFyR3JhZGllbnQ%2BPC9kZWZzPjxzdHlsZT50ZXh0e2ZvbnQ6NjAwIDQ0cHggLWFwcGxlLXN5c3RlbSxCbGlua01hY1N5c3RlbUZvbnQsJ1NlZ29lIFVJJyxSb2JvdG8sSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYsJ0FwcGxlIENvbG9yIEVtb2ppJywnU2Vnb2UgVUkgRW1vamknLCdTZWdvZSBVSSBTeW1ib2wnOy13ZWJraXQtdXNlci1zZWxlY3Q6bm9uZTt1c2VyLXNlbGVjdDpub25lfTwvc3R5bGU%2BPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9InVybCgjZykiLz48dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB4PSI1MCIgeT0iNjYiIGZpbGw9IiNmZmYiPtCg0J08L3RleHQ%2BPC9zdmc%2B",
+    "verified": true,
+    "subscribers": 3010000,
+    "photos": 69900,
+    "videos": 50700,
+    "files": 44,
+    "links": 54300
+   },
+   "oldestDate": "2026-12-12T07:29:39+00:00",
+   "newestDate": "2026-12-18T21:33:58+00:00",
+   "mostViewed": {
+    "views": 245000,
+    "url": "https://t.me/rian_ru/351624",
+    "text": "\u041c\u0435\u0440\u0446 \u0432\u044b\u0437\u0432\u0430\u043b \u0443\u0441\u043c\u0435\u0448\u043a\u0443 \u041b\u0430\u0432\u0440\u043e\u0432\u0430 \u0441\u043b\u043e\u0432\u0430\u043c\u0438, \u0447\u0442\u043e \u043d\u0430\u0446\u0438\u0441\u0442\u043e\u0432 \u043d\u0435\u0442 \u043d\u0438 \u043d\u0430 "
+   }
+  },
+  {
+   "channel": "nytimes",
+   "messagesSaved": 0,
+   "info": {
+    "title": "The New York Times",
+    "username": "nytimes",
+    "description": "New York Times coverage from around the world, including the Russia-Ukraine war. Get the latest at https://www.nytimes.com/world",
+    "photoUrl": "https://cdn1.telesco.pe/file/l0WPlMVWMN16IjicHyRb6nT_WZ0n1igGnJqJ4PL2_C6FgKH1Dwah9NhLBdo4XXJlkGRzIOLRMgo_gBS4ZB3PxV_0Gj70RHWDL-Nx1dj6jTIhVaCpiuRiSzagF67oQd5ytkhs_ERxBh2M4wjUH1HW3CFrGdYvPt7NwVvjsdkVr8GmX-WaX2teI5CuqGo0OpOXSEx8Xe8Pyuk7Q1h5k7dkv-X5cm9osURYEJOHLIWenEwrexp_7YRmkeFMwR-DnssxiFIMU191Vw7mA5O0QNwcvQr1XtOi770E3KQAEcQ5cOu8g_3MTyPRRVmm4JOtxqoDDFewKlsqVpKFibpxy7pCfA.jpg",
+    "verified": true,
+    "subscribers": 187000,
+    "photos": 3320,
+    "videos": 165,
+    "files": null,
+    "links": 2800
+   },
+   "oldestDate": null,
+   "newestDate": null,
+   "mostViewed": null
+  },
+  {
+   "channel": "bloomberg",
+   "messagesSaved": 1,
+   "info": {
+    "title": "Bloomberg",
+    "username": "bloomberg",
+    "description": "The first word in business news.",
+    "photoUrl": "https://cdn5.telesco.pe/file/Ynm6DAoH-PRVtgW3bAWZr9bRaHjYQ91mcANpWosAMjSocXVRyS_RNFImMYUnyzdiL8gSvqJY-2nSnVod8UlCfHEtls9ELc9YMbgaBWjPSXqFTGKBeeXuDiBsEwc5XiRmkbsWDxQg0xri4PlgZEEtLmbG3tTSiq8NeZ4dAtJOlHBC3V56HjataR6PXuW-wHMp_cK5F5Hhwm9zwnUC-Wz1hiyADP0ujSGFWFQHoiqe4FGev9wNDC1uzycp3MIh5yJOr9xn7ArFStt0S3HVNRMUim6BM8FHFr52Mns4xXBoyM0HW3PCndXqv4Jo3pRAWEDTFg8KnArQjrNvcUrwHhiP2A.jpg",
+    "verified": true,
+    "subscribers": 185000,
+    "photos": 801,
+    "videos": 49,
+    "files": null,
+    "links": 3180
+   },
+   "oldestDate": "2026-12-11T07:15:19+00:00",
+   "newestDate": "2026-12-11T07:15:19+00:00",
+   "mostViewed": {
+    "views": 22200,
+    "url": "https://t.me/bloomberg/3226",
+    "text": "\ud83d\udea8 LIVE NOW: Wall Street\u2019s move to overnight trading of US s"
+   }
+  },
+  {
+   "channel": "reuters",
+   "messagesSaved": 0,
+   "error": "\"reuters\" has no public web preview (it may be private, a group, a user or a bot, or it doesn't exist)."
+  },
+  {
+   "channel": "techcrunch",
+   "messagesSaved": 0,
+   "error": "\"techcrunch\" has no public web preview (it may be private, a group, a user or a bot, or it doesn't exist)."
+  }
+ ],
+ "failed": [
+  {
+   "channel": "reuters",
+   "error": "\"reuters\" has no public web preview (it may be private, a group, a user or a bot, or it doesn't exist)."
+  },
+  {
+   "channel": "techcrunch",
+   "error": "\"techcrunch\" has no public web preview (it may be private, a group, a user or a bot, or it doesn't exist)."
+  }
+ ]
+}
