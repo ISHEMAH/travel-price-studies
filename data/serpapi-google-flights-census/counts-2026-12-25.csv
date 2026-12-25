@@ -1,0 +1,64 @@
+kind,name,repos,share_of_487
+parameter_sent,departure_id,436,0.895
+parameter_sent,arrival_id,433,0.889
+parameter_sent,outbound_date,431,0.885
+parameter_sent,currency,399,0.819
+parameter_sent,hl,354,0.727
+parameter_sent,type,349,0.717
+parameter_sent,return_date,298,0.612
+parameter_sent,adults,237,0.487
+parameter_sent,gl,173,0.355
+parameter_sent,travel_class,157,0.322
+parameter_sent,stops,153,0.314
+parameter_sent,children,61,0.125
+parameter_sent,departure_token,50,0.103
+parameter_sent,booking_token,43,0.088
+parameter_sent,deep_search,35,0.072
+parameter_sent,max_price,32,0.066
+parameter_sent,sort_by,31,0.064
+parameter_sent,infants_in_seat,26,0.053
+parameter_sent,infants_on_lap,23,0.047
+parameter_sent,include_airlines,21,0.043
+parameter_sent,no_cache,17,0.035
+parameter_sent,show_hidden,13,0.027
+parameter_sent,outbound_times,11,0.023
+parameter_sent,multi_city_json,11,0.023
+parameter_sent,exclude_airlines,10,0.021
+parameter_sent,max_duration,7,0.014
+parameter_sent,layover_duration,6,0.012
+parameter_sent,return_times,6,0.012
+parameter_sent,exclude_conns,5,0.01
+parameter_sent,exclude_basic,3,0.006
+parameter_sent,bags,3,0.006
+parameter_sent,emissions,2,0.004
+parameter_sent,selected_flights_json,1,0.002
+response_field_read,best_flights,365,0.749
+response_field_read,other_flights,307,0.63
+response_field_read,total_duration,239,0.491
+response_field_read,flight_number,215,0.441
+response_field_read,layovers,108,0.222
+response_field_read,travel_class,88,0.181
+response_field_read,booking_token,84,0.172
+response_field_read,google_flights_url,80,0.164
+response_field_read,price_insights,78,0.16
+response_field_read,airline_logo,76,0.156
+response_field_read,departure_token,63,0.129
+response_field_read,airplane,60,0.123
+response_field_read,price_level,49,0.101
+response_field_read,carbon_emissions,45,0.092
+response_field_read,typical_price_range,42,0.086
+response_field_read,extensions,35,0.072
+response_field_read,lowest_price,34,0.07
+response_field_read,booking_options,29,0.06
+response_field_read,legroom,27,0.055
+response_field_read,overnight,25,0.051
+response_field_read,airports,23,0.047
+response_field_read,price_history,14,0.029
+response_field_read,often_delayed_by_over_30_min,11,0.023
+pattern,mentions serpapi,487,1.0
+pattern,return-leg call,99,0.203
+pattern,adults as text,93,0.191
+pattern,several airports,12,0.025
+pattern,kgmid,9,0.018
+pattern,searchapi.io,6,0.012
+pattern,type 3,4,0.008
