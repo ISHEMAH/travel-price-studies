@@ -1,0 +1,52 @@
+
+timeRange=30d run Jcy97uFeLOFcXHSdx 189s 1931 rows
+bbc.com          rwanda        plain    rows=100 title has it= 23  newest10=1/10
+bbc.com          rwanda        quoted   rows=100 title has it= 23  newest10=1/10
+bbc.com          rwanda        intitle  rows= 18 title has it= 18  newest10=10/10
+reuters.com      central bank  plain    rows=100 title has it=  3  newest10=1/10
+reuters.com      central bank  quoted   rows=100 title has it=  3  newest10=1/10
+reuters.com      central bank  intitle  rows= 60 title has it= 60  newest10=10/10
+techcrunch.com   openai        plain    rows=100 title has it= 15  newest10=1/10
+techcrunch.com   openai        quoted   rows=100 title has it= 15  newest10=1/10
+techcrunch.com   openai        intitle  rows= 17 title has it= 17  newest10=10/10
+theguardian.com  heat pump     plain    rows= 33 title has it=  1  newest10=0/10
+theguardian.com  heat pump     quoted   rows=  2 title has it=  1  newest10=1/2
+theguardian.com  heat pump     intitle  rows=  1 title has it=  1  newest10=1/1
+all sites        rwanda        plain    rows=100 title has it= 99  newest10=10/10
+all sites        rwanda        quoted   rows=100 title has it= 99  newest10=10/10
+all sites        rwanda        intitle  rows=100 title has it=100  newest10=10/10
+all sites        central bank  plain    rows=100 title has it= 93  newest10=10/10
+all sites        central bank  quoted   rows=100 title has it= 94  newest10=10/10
+all sites        central bank  intitle  rows=100 title has it=100  newest10=10/10
+all sites        openai        plain    rows=100 title has it= 70  newest10=10/10
+all sites        openai        quoted   rows=100 title has it= 70  newest10=10/10
+all sites        openai        intitle  rows=100 title has it= 74  newest10=10/10
+all sites        heat pump     plain    rows=100 title has it= 92  newest10=9/10
+all sites        heat pump     quoted   rows=100 title has it= 89  newest10=8/10
+all sites        heat pump     intitle  rows=100 title has it= 96  newest10=9/10
+
+timeRange=any run tV9miDRT30hYGIrsC 232s 2327 rows
+bbc.com          rwanda        plain    rows=100 title has it= 90  newest10=4/10
+bbc.com          rwanda        quoted   rows=100 title has it= 95  newest10=6/10
+bbc.com          rwanda        intitle  rows=100 title has it=100  newest10=10/10
+reuters.com      central bank  plain    rows=100 title has it=  3  newest10=1/10
+reuters.com      central bank  quoted   rows=100 title has it=  3  newest10=1/10
+reuters.com      central bank  intitle  rows=100 title has it=100  newest10=10/10
+techcrunch.com   openai        plain    rows=100 title has it= 80  newest10=1/10
+techcrunch.com   openai        quoted   rows=100 title has it= 80  newest10=1/10
+techcrunch.com   openai        intitle  rows=100 title has it=100  newest10=10/10
+theguardian.com  heat pump     plain    rows=100 title has it= 64  newest10=1/10
+theguardian.com  heat pump     quoted   rows=100 title has it= 67  newest10=8/10
+theguardian.com  heat pump     intitle  rows= 27 title has it= 26  newest10=9/10
+all sites        rwanda        plain    rows=100 title has it= 98  newest10=9/10
+all sites        rwanda        quoted   rows=100 title has it= 95  newest10=7/10
+all sites        rwanda        intitle  rows=100 title has it=100  newest10=10/10
+all sites        central bank  plain    rows=100 title has it= 69  newest10=6/10
+all sites        central bank  quoted   rows=100 title has it= 76  newest10=6/10
+all sites        central bank  intitle  rows=100 title has it=100  newest10=10/10
+all sites        openai        plain    rows=100 title has it= 81  newest10=9/10
+all sites        openai        quoted   rows=100 title has it= 81  newest10=9/10
+all sites        openai        intitle  rows=100 title has it= 87  newest10=10/10
+all sites        heat pump     plain    rows=100 title has it= 90  newest10=6/10
+all sites        heat pump     quoted   rows=100 title has it= 92  newest10=8/10
+all sites        heat pump     intitle  rows=100 title has it= 94  newest10=10/10

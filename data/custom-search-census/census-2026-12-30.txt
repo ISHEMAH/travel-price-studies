@@ -1,0 +1,21 @@
+"customsearch/v1" language:python total 10416
+"customsearch/v1" language:typescript total 3312
+"customsearch/v1" language:javascript total 5288
+600 files 589 repos
+num                 268 46%
+start               117 20%
+dateRestrict         32 5%
+sort by date         10 2%
+siteSearch           20 3%
+site: in query       17 3%
+searchType image    133 23%
+gl                   31 5%
+lr                   26 4%
+word news            14 2%
+date filter or date sort 36 | says news 14 | either 47 | both 3 | image 133
+reads link          378 64%
+reads title         267 45%
+reads snippet       214 36%
+reads displayLink    54 9%
+reads pagemap        57 10%
+python3 census.py $S/files.json  38.85s user 14.80s system 70% cpu 1:16.28 total

@@ -1,0 +1,11 @@
+Wed Dec 30 12:45:46 UTC 2026
+site=reuters.com          q=central bank           7d   rows=100 real_url=100 on_site=100 older_than_range=0 publishers=1 secs=210 SUCCEEDED 0q4CbxnCLs14i5GxF
+site=bbc.com              q=rwanda                 30d  rows=100 real_url=100 on_site=100 older_than_range=0 publishers=1 secs=168 SUCCEEDED jUXZOiijikxZph97r
+site=techcrunch.com       q=openai                 30d  rows=100 real_url=100 on_site=100 older_than_range=0 publishers=1 secs=191 SUCCEEDED 8OC22lrYOZm0WhuSd
+rows below: max 30 articles
+site=-                    q=heat pump subsidies    7d   rows= 10 real_url= 10 on_site=None older_than_range=0 publishers=8 secs=9 SUCCEEDED oWHimhHN6MBFdsgp3
+site=-                    q=electric vehicles      1d   rows= 30 real_url= 30 on_site=None older_than_range=0 publishers=24 secs=26 SUCCEEDED 4pd9em0b3qRb8rcpc
+site=dev.to               q=python                 30d  rows= 30 real_url= 30 on_site=30 older_than_range=0 publishers=1 secs=23 SUCCEEDED 6mYelcrg0i0aytGw1
+site=stackoverflow.com    q=python asyncio         any  rows= 30 real_url= 30 on_site=30 older_than_range=None publishers=2 secs=33 SUCCEEDED WaZEo1WfzPAzrptPi
+site=docs.python.org      q=asyncio                any  rows= 30 real_url= 30 on_site=30 older_than_range=None publishers=1 secs=23 SUCCEEDED jkbvVh0dUuoSRz0zh
+site=en.wikipedia.org     q=rwanda                 any  rows= 30 real_url= 30 on_site=30 older_than_range=None publishers=1 secs=29 SUCCEEDED CoALLbc7W0XuiWHLo

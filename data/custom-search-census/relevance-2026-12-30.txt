@@ -1,0 +1,64 @@
+run 9Cqw2ZvIbiGt9GloZ
+
+site:stackoverflow.com python asyncio: 10 rows, 9 mention a query word in title or URL
+   2026-06-09 https://agents.stackoverflow.com/about | About
+   2026-05-07 https://stackoverflow.com/questions/79937810/how-to-schedule-weekly-asyncio-tasks | python - How to Schedule Weekly Asyncio Tasks
+   2025-12-18 https://stackoverflow.com/questions/79850334/what-causes-memory-leaks-when-using-python-asyncio-tasks-in-a-long-running-servi | What causes memory leaks when using Python asyncio tasks in a long-running servi
+   2025-11-01 https://stackoverflow.com/questions/79806610/how-much-longer-will-an-asyncio-task-sleep | python - How much longer will an asyncio task sleep?
+   2025-06-23 https://stackoverflow.com/questions/79675732/how-to-cancel-an-await-asyncio-streamreader-readline-call | python 3.x - How to cancel an await asyncio.StreamReader.readline() call?
+   2024-12-14 https://stackoverflow.com/questions/79280244/is-it-safe-to-create-asyncio-event-loop-in-one-thread-and-run-it-in-another-thre | Is it safe to create asyncio event loop in one thread and run it in another thre
+
+site:docs.python.org asyncio: 10 rows, 7 mention a query word in title or URL
+   2026-12-16 https://docs.python.org/ko/3/improve-page.html?pagetitle=A+conceptual+overview+of+asyncio&pageurl=https%3A%2F%2Fdocs.python.org%2Fko%2F3%2Fhowto%2Fa-conceptual-overview-of-asyncio.html&pagesource=howto%2Fa-conceptual-overview-of-asyncio.rst | Improve a documentation page — Python 3.15.3 문서
+   2026-12-14 https://docs.python.org/3/howto/asyncio.html | How asyncio works
+   2026-10-08 https://docs.python.org/ko/3.16/deprecations/pending-removal-in-3.16.html | Pending removal in Python 3.16 — Python 3.16.0a3 문서
+   2026-09-13 https://docs.python.org/3/builtins/exceptions.html | Built-in Exceptions
+   2026-09-13 https://docs.python.org/3/builtins/stdtypes.html | Built-in Types
+   2026-09-08 https://docs.python.org/zh-tw/3.7/library/asyncio-exceptions.html | Exceptions — Python 3.7.14 說明文件
+
+site:en.wikipedia.org rwanda: 10 rows, 7 mention a query word in title or URL
+   2026-02-23 https://en.wikipedia.org/wiki/Date_and_time_notation_in_Rwanda | Date and time notation in Rwanda
+   2026-02-19 https://en.wikipedia.org/wiki/Associate_international_cricket_in_2026%E2%80%9327 | Associate international cricket in 2026–27
+   2025-11-26 https://en.wikipedia.org/wiki/Category:2026_in_Rwanda | Category:2026 in Rwanda
+   2025-11-06 https://en.wikipedia.org/wiki/El_Fasher_massacre | El Fasher massacre
+   2025-02-02 https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present) | M23 campaign (2022–present)
+   2024-11-09 https://en.wikipedia.org/wiki/LGBTQ_rights_in_Rwanda | LGBTQ rights in Rwanda
+
+site:developers.google.com custom search api: 10 rows, 6 mention a query word in title or URL
+   2026-12-29 https://developers.google.com/search/blog/2026/12/thank-you-2026 | Thank you, 2026! (With extra confetti and rubber chickens!) | Google Search Cent
+   2026-12-18 https://developers.google.com/edge/mediapipe/solutions | Google AI Edge
+   2026-12-18 https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker | Hand Landmarker | Google AI Edge
+   2026-12-16 https://developers.google.com/maps/documentation/javascript/overview | Overview | Maps JavaScript API
+   2026-12-15 https://developers.google.com/analytics/devguides/MCP | Try the Google Analytics MCP server
+   2026-12-11 https://codelabs.developers.google.com/getting-started-google-antigravity | Getting Started with Google Antigravity
+
+site:github.com amadeus api: 10 rows, 6 mention a query word in title or URL
+   2026-12-29 https://github.com/gusgordon/ignav-skill | gusgordon/ignav-skill: Official Ignav agent skill and MCP examples for live flig
+   2026-11-21 https://github.com/PacktPublishing/Building-Agentic-AI-Apps-with-Next.js-and-TypeScript | Building-Agentic-AI-Apps-with-Next.js-and-TypeScript
+   2026-11-16 https://github.com/AmadeusITGroup/amadeus-travel-toolkit | AmadeusITGroup/amadeus-travel-toolkit: A plugin marketplace bringing Amadeus tra
+   2026-10-12 https://github.com/Code-Amadeus/Amadeus | Code-Amadeus/Amadeus: Real-time multimodal desktop agent evolving toward a persi
+   2026-10-02 https://github.com/topics/makise-kurisu | Build software better, together
+   2026-09-23 https://github.com/api-evangelist/amadeus-traveler-media/insights | Repo insights · api-evangelist/amadeus-traveler-media
+
+site:gov.rw visa: 10 rows, 6 mention a query word in title or URL
+   2026-12-29 https://events.moh.gov.rw/gmmhs-2027/venue | Venue · 7th Global Ministerial Mental Health Summit
+   2026-12-25 http://rwandanationalarchives.gov.rw/browse?type=author&sort_by=1&order=ASC&rpp=20&etal=-1&value=Simon%2C+M.&starts_with=N | Browsing by Author Simon, M.
+   2026-12-22 http://rwandanationalarchives.gov.rw/handle/123456789/159800 | Demande de Prolongation des Visas de Séjour
+   2026-12-18 http://rwandanationalarchives.gov.rw/handle/123456789/22503 | Demande de Visa
+   2026-12-17 https://www.minaffet.gov.rw/docs-media/news-details/rwanda-and-russia-sign-visa-waiver-agreement | Rwanda and Russia sign visa waiver agreement
+   2026-12-17 https://www.minaffet.gov.rw/docs-media/news-details/rwanda-and-kazakhstan-sign-visa-exemption-agreement | Rwanda and Kazakhstan sign Visa Exemption agreement
+
+site:simonwillison.net sqlite: 10 rows, 2 mention a query word in title or URL
+   2026-12-30 https://simonwillison.net/2026/Dec/30/amos-wenger/ | A quote from Amos Wenger
+   2026-12-30 https://simonwillison.net/2026/Dec/30/jarvis/ | Jarvis
+   2026-12-29 https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/ | Datasette video advent calendar retrospective
+   2026-12-25 https://simonwillison.net/2026/Dec/25/building-datasette-plugins/ | How I build and release Datasette plugins (Datasette Advent Day 25)
+   2026-12-24 https://simonwillison.net/2026/Dec/24/ | Archive for Thursday, 24th December 2026
+   2026-12-24 https://simonwillison.net/2026/Dec/24/dbshare-town/ | Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+
+site:reuters.com asyncio: 0 rows, 0 mention a query word in title or URL
+
+decode off: 100 rows, 0 real urls, 9 s, run ov0EkqiatRTSF8DtU
+
+decode on, 8 parallel (default): 100 rows, 100 real urls, 94 s, run MAh9fei0h5TiD5AHN
+decode on, 20 parallel: 100 rows, 100 real urls, 75 s, run HBAxvAWS4xXZm1Pk5

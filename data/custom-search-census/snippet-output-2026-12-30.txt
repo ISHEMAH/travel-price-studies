@@ -1,0 +1,6 @@
+2026-12-30 www.reuters.com | Pakistan central bank says financial firms may suspend online services due to cyber risks
+2026-12-30 www.reuters.com | Delayed IMF programme could undermine Ugandan shilling stability, central bank says
+2026-12-30 www.reuters.com | Hungary's government, central bank to set euro timetable in 2027, finance minister says
+2026-12-28 www.reuters.com | Israel central bank chief to step down nearly two years early
+2026-12-25 www.reuters.com | China's central bank vows to maintain financial market stability
+/private/tmp/claude-501/s/178523536740/scratchpad/w/venv/bin/python snippet.p  0.32s user 0.07s system 3% cpu 10.822 total

@@ -1,0 +1,4 @@
+site:reuters.com central bank 100 rows; title on topic: all 25 | newest 10 5 | Google's first 10 8 | secs 210 | from 2026-12-23
+site:bbc.com rwanda 100 rows; title on topic: all 23 | newest 10 1 | Google's first 10 0 | secs 168 | from 2026-12-01
+site:techcrunch.com openai 100 rows; title on topic: all 18 | newest 10 1 | Google's first 10 4 | secs 191 | from 2026-12-01
+site:reuters.com central bank 5 rows; title on topic: all 0 | newest 10 0 | Google's first 10 0 | secs 39 | from 2026-12-30
