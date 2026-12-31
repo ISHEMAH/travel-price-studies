@@ -1,0 +1,17 @@
+searches 96
+2027-02-16 Counter({'typical': 25, 'low': 23})
+2027-04-13 Counter({'low': 30, 'typical': 16, 'high': 2})
+all Counter({'low': 53, 'typical': 41, 'high': 2})
+history lengths Counter({61: 76, 62: 19, 9: 1})
+first/last dates [(('2026-11-01', '2026-12-31'), 47), (('2026-10-31', '2026-12-30'), 29), (('2026-10-31', '2026-12-31'), 19)]
+last history == today's cheapest 95 95
+low 53 cheaper at least one day in past: 29 | >=5% cheaper: 21 | >=10%: 13 | at/below own 60d median: 46 | strictly below: 44 | median % cheaper min: 2.0 | median share of days cheaper 0.05
+typical 41 cheaper at least one day in past: 38 | >=5% cheaper: 28 | >=10%: 20 | at/below own 60d median: 27 | strictly below: 22 | median % cheaper min: 9.8 | median share of days cheaper 0.32
+high 1 cheaper at least one day in past: 1 | >=5% cheaper: 0 | >=10%: 0 | at/below own 60d median: 1 | strictly below: 0 | median % cheaper min: 2.4 | median share of days cheaper 0.08
+low, distance under low bound median % 12.6 within 5%: 14
+typical/high but at 60d min or lower: [('JFK-LAX', '2027-04-13', 154), ('ORD-MIA', '2027-04-13', 79), ('DXB-BOM', '2027-02-16', 136)]
+low but above 60d median: [('BOS-DUB', '2027-04-13', 281, 263.0), ('SYD-LAX', '2027-04-13', 484, 482), ('GRU-LIS', '2027-04-13', 471, 383.0), ('ATL-LAS', '2027-02-16', 72, 65.5), ('LOS-LHR', '2027-02-16', 379, 375.0), ('SIN-SYD', '2027-02-16', 329, 300.0), ('DUB-LHR', '2027-02-16', 51, 47.5)]
+change share 0.409 median changes 26
+max/min ratio median 1.32 range width median 1.38
+history days under low bound 0.43
+first drop into low: n 44 cheaper within 14d 31 14d later higher 22 same 4 lower 18 median later 0.002
