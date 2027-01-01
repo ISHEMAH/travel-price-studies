@@ -1,0 +1,3 @@
+# What public code sends to SerpApi's Google Hotels engine (1 Jan 2027)
+GitHub code search for `"google_hotels" "check_in_date"` in Python and TypeScript (first 200 results each) and JavaScript (first 100): 500 files, 413 repos, 375 of which mention SerpApi. `counts-2027-01-01.txt` counts repos per request parameter and response field, and how many could move to the Google Hotels Scraper Actor. Text matching only; no code was run. Repo names are left out on purpose.
+`collect.py` fetches the files, `python3 analyze.py census/files.json` counts them, `adapter.py` is the tested switch from the article.

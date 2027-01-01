@@ -1,0 +1,63 @@
+files 500 repos 413 mention SerpApi 375
+PARAMS
+  check_in_date          336  90%
+  q                      335  89%
+  check_out_date         333  89%
+  currency               296  79%
+  hl                     265  71%
+  adults                 263  70%
+  gl                     224  60%
+  rating                  94  25%
+  children                88  23%
+  sort_by                 75  20%
+  max_price               50  13%
+  hotel_class             45  12%
+  property_token          41  11%
+  children_ages           38  10%
+  min_price               35   9%
+  vacation_rentals        30   8%
+  amenities               30   8%
+  free_cancellation       18   5%
+  next_page_token         17   5%
+  no_cache                15   4%
+  property_types          13   3%
+  bedrooms                12   3%
+  special_offers           9   2%
+  bathrooms                8   2%
+  eco_certified            6   2%
+  brands                   6   2%
+  async                    2   1%
+FIELDS
+  properties             292  78%
+  name                   277  74%
+  rate_per_night         217  58%
+  overall_rating         190  51%
+  link                   172  46%
+  reviews                155  41%
+  amenities              145  39%
+  extracted_lowest       137  37%
+  total_rate             134  36%
+  thumbnail              120  32%
+  images                 117  31%
+  description            106  28%
+  hotel_class             98  26%
+  gps_coordinates         93  25%
+  property_token          84  22%
+  address                 81  22%
+  prices                  51  14%
+  check_in_time           45  12%
+  nearby_places           35   9%
+  location_rating         21   6%
+  phone                   17   5%
+  typical_price_range     15   4%
+  featured_prices         12   3%
+  deal                    11   3%
+  ads                      9   2%
+direct: 193 51%
+needs client-side step: 43 11%
+names an unsupported parameter: 139 37%
+unsupported: [('children', 88), ('property_token', 41), ('children_ages', 38), ('vacation_rentals', 30), ('amenities', 30), ('free_cancellation', 18), ('property_types', 13), ('bedrooms', 12), ('special_offers', 9), ('bathrooms', 8), ('eco_certified', 6), ('brands', 6)]
+request fits: 236 63%; of those also read a field the Actor lacks: 110; fits both ways: 126 34%
+missing fields: [('amenities', 81), ('property_token', 37), ('check_in_time', 22), ('typical_price_range', 10), ('location_rating', 8), ('ads', 5)]
+names children or children_ages: 89
+reads per-site prices: 53
